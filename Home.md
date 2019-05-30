@@ -7,4 +7,5 @@ You may also be interested in refrencing the following resources:
 | Resource      | Description   |
 | ------------- | ------------- |
 | **[End-user Documentation](https://docs.wpeverest.com/docs/everest-forms/)** | Docs for users, including documentation for extensions. |
+| **[The Development Blog](https://wpeverest.com/blog/)** | Where we post about everything happening in the core. |
 | **[How to contribute](https://github.com/wpeverest/everest-forms/blob/master/.github/CONTRIBUTING.md)** | How to contribute to Everest Forms core. |

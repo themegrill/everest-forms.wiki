@@ -1,4 +1,4 @@
-<p align="center"><a href="https://wpeverest.com/wordpress-plugins/everest-forms/"><img src="https://github.com/wpeverest/everest-forms/blob/master/.github/logo.png" alt="Everest Forms"></a></p>
+[[https://github.com/wpeverest/everest-forms/wiki/images/wiki.png|alt=Everest Forms WIKI]]
 
 Howdy! The Everest Forms Wiki is where we place our **developer focused documentation** for the **core Everest Forms project**. See the links on the right side of the page to navigate!
 
